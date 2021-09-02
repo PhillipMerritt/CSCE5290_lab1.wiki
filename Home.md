@@ -18,5 +18,5 @@ The page about SpaceX talks about SpaceX a lot. There seems to be a rocket calle
 
 Yes I created a barchart using matplotlib.
 
-![](frequency_graph.png)
+![](https://github.com/PhillipMerritt/CSCE5290_lab1/blob/master/frequency_graph.png?raw=true)
  
